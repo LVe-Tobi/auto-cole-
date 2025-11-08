@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . '/../src/functions.php'; session_start(); if(!isset($_SESSION['school_id'])){ header('Location: login.php'); exit; } if(!isset($_GET['id'])){ header('Location: dashboard.php'); exit; } deleteCandidate((int)$_GET['id']); header('Location: dashboard.php'); exit; ?>

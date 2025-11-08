@@ -1,0 +1,1 @@
+<footer style='text-align:center;color:#9fb3c8;padding:28px 0'>© E-Facture Auto — 2025</footer><script src='assets/js/app.js'></script></body></html>
